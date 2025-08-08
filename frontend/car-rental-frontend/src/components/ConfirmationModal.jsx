@@ -1,0 +1,22 @@
+import React from "react";
+
+const ConfirmationModal = ({ isOpen, onClose, message }) => {
+  if (!isOpen) return null;
+
+  return (
+    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+      <div className="bg-white p-6 rounded-lg max-w-md w-full">
+        <h2 className="text-2xl font-bold text-green-600 mb-4">Success!</h2>
+        <p className="mb-6">{message}</p>
+        <button
+          onClick={onClose}
+          className="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  );
+};
+
+export default ConfirmationModal;
