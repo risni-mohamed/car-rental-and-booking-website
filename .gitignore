@@ -1,0 +1,25 @@
+# Node dependencies
+node_modules/
+build/
+dist/
+
+# C# build artifacts
+bin/
+obj/
+*.exe
+*.dll
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment files
+.env
+car-rental-frontend/.env
+car-rental-backend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
